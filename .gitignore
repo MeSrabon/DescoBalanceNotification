@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Cloudflare Workers
+.wrangler/
+dist/
+worker/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.dev.vars
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build outputs
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+
+# Testing
+coverage/
+.nyc_output/
+
+# Secrets (just in case)
+secrets.txt
+config.local.json
+index.copy.ts
+DEPLOYMENT.md
+LOCAL-TEST-SUMMARY.md
+/src/index copy.ts
+setup-production.sh
+SUMMARY.md
+TEST-RESULTS.md
+TESTING.md
+TYPESCRIPT.md

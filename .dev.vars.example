@@ -1,0 +1,15 @@
+# Local Development Environment Variables
+# Copy this file to .dev.vars and fill in your actual values
+# .dev.vars is ignored by git for security
+
+# Your Telegram Bot Token from @BotFather
+TELEGRAM_BOT_TOKEN=123456789:ABCdefGHIjklMNOpqrsTUVwxyz
+
+# Your Telegram Chat ID
+TELEGRAM_CHAT_ID=123456789
+
+# Comma-separated DESCO account numbers
+ACCOUNT_NUMBERS=41282611,41282612
+
+# Or as JSON array:
+# ACCOUNT_NUMBERS=["41282611","41282612"]

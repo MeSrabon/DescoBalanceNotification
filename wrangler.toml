@@ -1,0 +1,27 @@
+name = "notification"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+# Cron trigger: Daily at 1:00 AM Asia/Dhaka (19:00 UTC previous day)
+# Dhaka is UTC+6, so 1:00 AM Dhaka = 19:00 UTC (previous day)
+[triggers]
+crons = ["0 19 * * *"]
+
+# Environment variables (non-sensitive)
+# Note: Secrets should be set via `wrangler secret put` command
+[vars]
+# ACCOUNT_NUMBERS will be set as a secret for security
+# TELEGRAM_BOT_TOKEN will be set as a secret
+# TELEGRAM_CHAT_ID will be set as a secret
+
+# Optional: Set limits
+# [limits]
+# cpu_ms = 10000
+
+# Optional: Set worker name for different environments
+# Uncomment and modify for staging/production environments
+# [env.production]
+# name = "notification-production"
+
+# [env.staging]
+# name = "notification-staging"
